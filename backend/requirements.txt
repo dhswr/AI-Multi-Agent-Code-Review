@@ -1,0 +1,17 @@
+fastapi>=0.136.0
+uvicorn[standard]
+websockets
+sqlalchemy[asyncio]>=2.0
+aiosqlite
+alembic
+anthropic>=0.40.0
+chromadb>=0.5.0
+pyyaml
+pydantic>=2.0
+pydantic-settings
+httpx
+python-dotenv
+tenacity
+python-jose[cryptography]
+pytest
+pytest-asyncio
