@@ -1,0 +1,63 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "projects": "Projects"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "failed": "Failed to load dashboard",
+    "stats": {
+      "projects": "Projects",
+      "pullRequests": "Pull Requests",
+      "reviews": "Reviews",
+      "activeBlockers": "Active Blockers"
+    },
+    "howItWorks": "How It Works",
+    "steps": [
+      { "title": "Connect Repository", "desc": "Add a webhook to your GitHub, GitLab, or Gitee repo." },
+      { "title": "Configure Rules", "desc": "Drop a .ai-review.yml in your project root to customize review rules." },
+      { "title": "Open a PR", "desc": "Create a pull request. Our AI agents automatically review it within seconds." },
+      { "title": "Review Feedback", "desc": "Receive friendly, educational feedback graded by severity: Blocker, Warning, Suggestion." },
+      { "title": "Iterate & Learn", "desc": "Rate review comments. The system learns from your feedback over time." },
+      { "title": "Merge with Confidence", "desc": "Blocker issues auto-prevent merge until resolved. CI runs only affected tests." }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "addProject": "Add Project",
+    "empty": "No projects yet",
+    "emptyHint": "Connect your first repository to get started with AI-powered code review."
+  },
+  "projectDetail": {
+    "notFound": "Project not found",
+    "platform": "Platform",
+    "repository": "Repository",
+    "configPath": "Config Path",
+    "status": "Status",
+    "active": "Active",
+    "inactive": "Inactive"
+  },
+  "reviewDetail": {
+    "title": "Review Details",
+    "notFound": "Review not found",
+    "mergeBlocked": "Merge Blocked",
+    "comments": "comments",
+    "blockers": "Blockers",
+    "warnings": "Warnings",
+    "suggestions": "Suggestions",
+    "noIssues": "No issues found. Great work!"
+  },
+  "reviewComment": {
+    "helpful": "Was this helpful?",
+    "useful": "Useful",
+    "notUseful": "Not Useful"
+  },
+  "severity": {
+    "blocker": "BLOCKER",
+    "warning": "WARNING",
+    "suggestion": "SUGGESTION"
+  },
+  "language": {
+    "switch": "中文"
+  }
+}

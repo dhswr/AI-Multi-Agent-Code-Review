@@ -1,3 +1,5 @@
+import { useTranslation } from 'react-i18next';
+
 interface Props {
   severity: 'blocker' | 'warning' | 'suggestion';
 }
@@ -9,9 +11,11 @@ const styles: Record<string, string> = {
 };
 
 export default function SeverityBadge({ severity }: Props) {
+  const { t } = useTranslation();
+
   return (
     <span className={`text-xs font-semibold px-2 py-0.5 rounded-full border ${styles[severity]}`}>
-      {severity.toUpperCase()}
+      {t(`severity.${severity}`)}
     </span>
   );
 }

@@ -1,9 +1,11 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import type { Project } from '../types';
 import { fetchProjects } from '../api/projects';
 
 export default function ProjectsList() {
+  const { t } = useTranslation();
   const [projects, setProjects] = useState<Project[]>([]);
   const [loading, setLoading] = useState(true);
 
@@ -25,16 +27,16 @@ export default function ProjectsList() {
   return (
     <div>
       <div className="flex justify-between items-center mb-6">
-        <h1 className="text-2xl font-bold text-gray-900">Projects</h1>
+        <h1 className="text-2xl font-bold text-gray-900">{t('projects.title')}</h1>
         <button className="bg-indigo-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-indigo-700">
-          Add Project
+          {t('projects.addProject')}
         </button>
       </div>
 
       {projects.length === 0 ? (
         <div className="text-center text-gray-500 py-12 bg-white rounded-lg border border-gray-200">
-          <p className="text-lg font-medium">No projects yet</p>
-          <p className="mt-1 text-sm">Connect your first repository to get started with AI-powered code review.</p>
+          <p className="text-lg font-medium">{t('projects.empty')}</p>
+          <p className="mt-1 text-sm">{t('projects.emptyHint')}</p>
         </div>
       ) : (
         <div className="space-y-3">

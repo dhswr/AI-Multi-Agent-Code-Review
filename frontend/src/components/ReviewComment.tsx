@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import type { ReviewComment as ReviewCommentType } from '../types';
 import SeverityBadge from './SeverityBadge';
 
@@ -7,6 +8,8 @@ interface Props {
 }
 
 export default function ReviewComment({ comment, onRate }: Props) {
+  const { t } = useTranslation();
+
   return (
     <div className="bg-white border border-gray-200 rounded-lg p-4 mb-3">
       <div className="flex items-center justify-between mb-2">
@@ -33,18 +36,18 @@ export default function ReviewComment({ comment, onRate }: Props) {
 
       {onRate && (
         <div className="mt-3 flex items-center gap-2 border-t pt-3">
-          <span className="text-xs text-gray-500">Was this helpful?</span>
+          <span className="text-xs text-gray-500">{t('reviewComment.helpful')}</span>
           <button
             onClick={() => onRate('useful')}
             className="text-xs px-2 py-1 rounded bg-green-100 text-green-700 hover:bg-green-200"
           >
-            Useful
+            {t('reviewComment.useful')}
           </button>
           <button
             onClick={() => onRate('not_useful')}
             className="text-xs px-2 py-1 rounded bg-gray-100 text-gray-600 hover:bg-gray-200"
           >
-            Not Useful
+            {t('reviewComment.notUseful')}
           </button>
         </div>
       )}

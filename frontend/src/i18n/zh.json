@@ -1,0 +1,63 @@
+{
+  "nav": {
+    "dashboard": "仪表盘",
+    "projects": "项目列表"
+  },
+  "dashboard": {
+    "title": "仪表盘",
+    "failed": "加载仪表盘失败",
+    "stats": {
+      "projects": "项目数",
+      "pullRequests": "PR 数",
+      "reviews": "评审数",
+      "activeBlockers": "活跃阻断项"
+    },
+    "howItWorks": "工作流程",
+    "steps": [
+      { "title": "连接仓库", "desc": "为你的 GitHub、GitLab 或 Gitee 仓库添加 Webhook。" },
+      { "title": "配置规则", "desc": "在项目根目录放置 .ai-review.yml 文件来定制评审规则。" },
+      { "title": "发起 PR", "desc": "创建 Pull Request，AI 代理会在数秒内自动完成评审。" },
+      { "title": "查看反馈", "desc": "获取分级的有好教育性反馈：阻断、警告、建议。" },
+      { "title": "迭代学习", "desc": "对评审意见评分，系统会从你的反馈中不断学习。" },
+      { "title": "放心合并", "desc": "阻断级别问题会自动阻止合并，直到解决为止。" }
+    ]
+  },
+  "projects": {
+    "title": "项目列表",
+    "addProject": "添加项目",
+    "empty": "暂无项目",
+    "emptyHint": "连接你的第一个仓库，开始使用 AI 驱动的代码评审。"
+  },
+  "projectDetail": {
+    "notFound": "项目未找到",
+    "platform": "平台",
+    "repository": "仓库地址",
+    "configPath": "配置文件路径",
+    "status": "状态",
+    "active": "活跃",
+    "inactive": "未激活"
+  },
+  "reviewDetail": {
+    "title": "评审详情",
+    "notFound": "评审未找到",
+    "mergeBlocked": "合并已阻断",
+    "comments": "条评论",
+    "blockers": "阻断",
+    "warnings": "警告",
+    "suggestions": "建议",
+    "noIssues": "未发现问题，干得漂亮！"
+  },
+  "reviewComment": {
+    "helpful": "这条意见对你有帮助吗？",
+    "useful": "有用",
+    "notUseful": "没用"
+  },
+  "severity": {
+    "blocker": "阻断",
+    "warning": "警告",
+    "suggestion": "建议"
+  },
+  "language": {
+    "switch": "English"
+  }
+}

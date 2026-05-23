@@ -1,12 +1,15 @@
 import { Link, Outlet, useLocation } from 'react-router-dom';
-
-const navItems = [
-  { path: '/', label: 'Dashboard' },
-  { path: '/projects', label: 'Projects' },
-];
+import { useTranslation } from 'react-i18next';
+import LanguageSwitcher from './LanguageSwitcher';
 
 export default function Layout() {
   const location = useLocation();
+  const { t } = useTranslation();
+
+  const navItems = [
+    { path: '/', label: t('nav.dashboard') },
+    { path: '/projects', label: t('nav.projects') },
+  ];
 
   return (
     <div className="min-h-screen bg-gray-50">
@@ -32,6 +35,9 @@ export default function Layout() {
                   </Link>
                 ))}
               </div>
+            </div>
+            <div className="flex items-center">
+              <LanguageSwitcher />
             </div>
           </div>
         </div>
